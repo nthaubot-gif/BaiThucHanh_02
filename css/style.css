@@ -1,0 +1,199 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* background */
+.header-background img{
+    width: 100%;
+    height: auto;
+}
+.header-background{
+    position: relative;
+}
+/* Header */
+.header-top{
+
+    width: 100%; /* chiếm hết chiều ngang banner */
+    height: 180px;
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: space-between; /* logo bên trái, hotline bên phải */
+    align-items: center;
+
+
+    border-bottom: 2px solid white; /* đường kẻ dưới */
+
+}
+.logo img{
+    /* width: 280px;
+    height: 180px; */
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.header-top p{
+    color: white;
+    background-color: #49A333;
+
+    display: block;
+    font-size: 40px;
+
+    border-radius: 5px;
+
+    display: block;
+    line-height: 80px;
+    padding: 0 40px;
+}
+
+/* đăng kí */
+.dangky{
+    width: 100%; /* chiếm hết chiều ngang banner */
+    position: absolute;
+    top: 300px;
+    background-color: #678B37;
+
+    border: 4px solid #CED086;   /* viền xanh dày 4px */
+    width: 360px;
+    box-sizing: border-box; /*giữ nguyên chiều dài cao box*/
+    padding: 10px;
+}
+.dangky li,
+.dangky p{
+    text-align: center;
+    color: white;
+}
+.dangky p{
+    padding-bottom: 10px;
+    font-size: 40px;
+}
+.dangky li{
+    padding-bottom: 5px;
+}
+.dangky p{
+    font-style: italic;  /* chữ nghiêng */
+}
+.dangky input{
+    width: 100%;
+    display: block;
+}
+.dangky input{
+    background: transparent; /* bỏ nền */
+    border: none;            /* bỏ viền */
+    padding: 5px 0;
+    border-bottom: 1px solid white; /* đường kẻ dưới */
+}
+.dangky input::placeholder {
+  color: white;         /* màu chữ placeholder */
+  font-style: italic;  /* nghiêng chữ nếu muốn */
+  opacity: 1;          /* tránh bị mờ (trình duyệt mặc định giảm opacity) */
+  
+}
+.dangky button{
+    color: white;
+    background-color: #C5D301;
+    line-height: 40px;
+    padding: 0 40px;
+    margin: 5px 0;
+}
+.dangky form {
+  text-align: center; /* căn giữa nội dung bên trong */
+}
+/* Tổng thể mặt bằng và Nét đẹp hơi thở*/
+.thanbai{
+    display: flex;
+    gap: 40px;
+}
+
+.banner__image img{
+    width: 100%;
+    border: 4px dashed green; /* viền 4px, nét đứt, màu xanh lá */
+    border-radius: 8px;      /* bo góc nhẹ cho đẹp (tùy chọn) */
+}
+.thanbai .text{
+    text-align: justify;
+    padding-bottom: 100px;
+    font-size: 18px;
+}
+.thanbai .text h2{
+    color: #49A333;
+    font-size: 18px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+.thanbai .textn{
+    padding-top: 50px;
+}
+
+/* Kết nối đa chiều */
+.section-about2{
+    /* width: 100%; */
+    display: flex;
+    gap: 40px;
+    background-color: #81AF53;
+}
+.ss{
+    padding: 20px 0;
+    box-sizing: border-box;
+    background-color: #81AF53;
+}
+
+.section-about2 .text{
+    color: white;
+    text-align: justify;
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+.section-about2 h2{
+    text-decoration: underline;
+    text-underline-offset: 8px; /* đẩy underline xuống xa chữ */
+    padding-bottom: 20px;
+    font-size: 18px;
+    /* text-align: center; */
+}
+.section-about{
+    width: 100%;
+    padding: 20px 0;
+}
+/* Form cuối trang */
+.section-register{
+    background-color: #DCE085;
+}
+.tu-van{
+    padding-bottom: 20px;
+}
+.tu-van form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 cột */
+  /*gap: 10px;  khoảng cách giữa các ô */
+
+    column-gap: 30px; /* chỉ cách nhau ngang */
+    row-gap: 10px;    /* cách nhau dọc */
+}
+
+.form-cuoi h2{
+    text-align: center;
+    font-size: 22px;
+    padding: 20px 0;
+}
+
+.tu-van input,
+.tu-van button{
+    border: none;            /* bỏ viền */
+    line-height: 30px;
+}
+.tu-van button{
+    background-color: #49A333;
+    color: white;
+}
+
+.paa{
+    padding: 0 25%;
+}
+
+.dangkypaa{
+    padding-bottom: 20px;
+}
