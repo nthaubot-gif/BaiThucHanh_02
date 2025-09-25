@@ -197,3 +197,83 @@
 .dangkypaa{
     padding-bottom: 20px;
 }
+
+
+/* responsive */
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .paa {
+    padding: 0 10%; /* thu hẹp padding */
+  }
+
+  .header-top {
+    flex-direction: column; /* logo và hotline xếp dọc */
+    height: auto;
+    padding: 10px 0;
+    gap: 10px;
+  }
+
+  .header-top p {
+    font-size: 24px;
+    line-height: 50px;
+    padding: 0 20px;
+  }
+
+  .dangky {
+    position: static; /* bỏ absolute */
+    margin: 20px auto;
+    width: 80%; /* co vừa màn hình tablet */
+  }
+
+  .thanbai {
+    flex-direction: column; /* xếp dọc thay vì ngang */
+    gap: 20px;
+  }
+
+  .section-about2 {
+    flex-direction: column; /* ảnh dưới, chữ trên */
+    gap: 20px;
+  }
+
+  .tu-van form {
+    grid-template-columns: 1fr; /* form thành 1 cột */
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .paa {
+    padding: 0 5%;
+  }
+
+  .header-top p {
+    font-size: 18px;
+    line-height: 40px;
+    padding: 0 10px;
+  }
+
+  .dangky {
+    width: 100%; /* chiếm full màn hình mobile */
+  }
+
+  .dangky p {
+    font-size: 20px;
+  }
+
+  .dangky input,
+  .dangky button {
+    font-size: 16px;
+    line-height: 30px;
+  }
+
+  .thanbai .text,
+  .section-about2 .text {
+    font-size: 16px;
+    padding-bottom: 20px;
+  }
+
+  .form-cuoi h2 {
+    font-size: 18px;
+    padding: 10px;
+  }
+}
